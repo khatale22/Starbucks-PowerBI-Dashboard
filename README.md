@@ -87,7 +87,7 @@ This project uses two CSV datasets:
 
 ## 📷 Dashboard Preview
 
-[![Starbucks Power BI Dashboard](Starbucks_Analysis_DashBoard.png)](Starbucks_Analysis_DashBoard.png)
+[![Starbucks Power BI Dashboard](Starbucks_Analysis_Dashboard.png)](Starbucks_Analysis_Dashboard.png)
 
 ## 🚀 Conclusion
 
